@@ -1,0 +1,55 @@
+# ============================================================
+# .gitignore — Projet Datacenter Energy CNN (Projet 19)
+# ============================================================
+
+# --- Bytecode Python compilé ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# --- Environnements virtuels ---
+venv/
+env/
+.venv/
+.env/
+ENV/
+
+# --- Fichiers de configuration personnels (secrets) ---
+.env
+*.env
+kaggle.json
+secrets.json
+*.pem
+*.key
+*.token
+
+# --- Cache Jupyter / IPython ---
+.ipynb_checkpoints/
+*.ipynb
+
+# --- Répertoire de sauvegarde interne (backups locaux) ---
+backup/
+
+# --- Cache système Windows ---
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# --- Fichiers macOS / Linux ---
+.DS_Store
+*.swp
+*.swo
+
+# --- Logs et fichiers temporaires ---
+*.log
+*.tmp
+*.bak
+*.orig
+
+# INCLUS INTENTIONNELLEMENT (ne pas exclure) :
+# data/datacenter_thermal_maps.npz  (5 MB — dans les limites GitHub)
+# data/thermal_metadata.csv
+# models/best_thermal_cnn.pth
+# results/*.png

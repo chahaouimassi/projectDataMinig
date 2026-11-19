@@ -1,0 +1,18 @@
+# Dépendances principales - Projet 19 : Efficacité Énergétique des Datacenters (CNN 2D)
+# PyTorch pour le modèle CNN convolutif 2D
+torch>=2.0.0
+
+# Manipulation de données et matrices numériques
+numpy>=1.22.0
+pandas>=1.4.0
+
+# Métriques d'évaluation (classification_report, confusion_matrix, train_test_split)
+scikit-learn>=1.1.0
+
+# Visualisation des cartes thermiques 2D et courbes d'entraînement
+matplotlib>=3.5.0
+seaborn>=0.12.0
+
+# Dépendances optionnelles (non requises pour le pipeline standard) :
+# torchvision>=0.15.0  # Optionnel : non requis (réseau CNN natif en Conv2D)
+# kaggle>=1.5.12       # Optionnel : requis uniquement pour le téléchargement Kaggle CLI
